@@ -1,0 +1,15 @@
+//
+//  cmdline.hpp
+//  msdscript
+//
+//  Created by MIN-SHAN, LEE on 1/27/26.
+//
+
+#ifndef cmdline_hpp
+#define cmdline_hpp
+
+#include <stdio.h>
+
+void use_arguments(int argc, char* argv[]);
+
+#endif /* cmdline_hpp */
